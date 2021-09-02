@@ -10,5 +10,5 @@ Devices:
 * get this examples: https://github.com/android/connectivity-samples/   and try BluetoothLeGatt 
 
 ## Windows
-Bluetooth LE Lab application
+Bluetooth LE Explorer application
 
