@@ -12,3 +12,6 @@ Devices:
 ## Windows
 Bluetooth LE Explorer application
 
+## Python
+Bleak (https://pypi.org/project/bleak/)
+
