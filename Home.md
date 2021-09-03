@@ -7,6 +7,7 @@ Devices:
 
 ## Android
 * Install Android Studio
+* Android Studio tutorial (11 hours): https://www.youtube.com/watch?v=fis26HvvDII
 * get this examples: https://github.com/android/connectivity-samples/   and try BluetoothLeGatt 
 
 ## Windows
