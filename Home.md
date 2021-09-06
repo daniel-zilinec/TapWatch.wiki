@@ -16,3 +16,6 @@ Bluetooth LE Explorer application
 ## Python
 Bleak (https://pypi.org/project/bleak/)
 
+## Zephyr RTOS
+* Install howto: https://learn.adafruit.com/blinking-led-with-zephyr-rtos
+
