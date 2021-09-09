@@ -19,3 +19,6 @@ Bleak (https://pypi.org/project/bleak/)
 ## Zephyr RTOS
 * Install howto: https://learn.adafruit.com/blinking-led-with-zephyr-rtos
 
+## STM32WB BLE
+* https://blog.davidbramsay.com/getting-started-with-stm32wb-and-ble-communications/    How to edit BLE_p2pServer example
+
